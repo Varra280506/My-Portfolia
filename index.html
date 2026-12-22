@@ -3,666 +3,479 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Varrshan Sureshkumar</title>
-<meta name="description" content="Full-stack developer in Colombo. LMS platforms, admissions websites and admin dashboards built for Aspire's education group.">
+<title>Varrshan Sureshkumar | Business software, built by someone who runs a business</title>
+<meta name="description" content="Varrshan Sureshkumar designs, builds and looks after business platforms: learning systems, admissions websites, dashboards and internal tools. Based in Colombo, Sri Lanka.">
+<meta name="theme-color" content="#2B1628">
+<link rel="canonical" href="https://varrshan.dev/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://varrshan.dev/">
+<meta property="og:title" content="Varrshan Sureshkumar">
+<meta property="og:description" content="Business software, built by someone who runs a business.">
+<meta property="og:image" content="https://varrshan.dev/img/varrshan-portrait.webp">
+<link rel="icon" href="img/varrshan-avatar.webp" type="image/webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Young+Serif&display=swap">
 <style>
-/* Layout: an editorial index of shipped work. Real screenshots in browser frames carry the page;
-   type and a single teal accent stay quiet around them. Each case study reads like a release manifest. */
+/* Palette is taken from the portrait's backdrop: plum and gold. Screenshots carry the page. */
 :root{
-  --paper:#F3F4F1; --surface:#FFFFFF; --sunk:#E9EBE6; --ink:#14171B; --muted:#5A6067; --faint:#8A9097;
-  --line:#D9DCD5; --accent:#0F6F61; --accent-ink:#FFFFFF; --accent-soft:#DCEDE8; --live:#1A9A62; --frame:#E4E6E1; --shadow:rgba(20,28,32,.14);
-  --f-display:"Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
-  --f-body:"Geist", "Segoe UI", system-ui, -apple-system, sans-serif;
-  --f-mono:"Geist Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
-  --wrap:1200px; --radius:14px;
+  color-scheme:light;
+  --plum:#2B1628; --plum-2:#3D2339; --on-plum:#F8F3F7; --on-plum-2:#CDBBC9;
+  --paper:#F8F6F9; --white:#fff; --ink:#26151F; --muted:#65535F; --line:#DED5DC; --gold:#F2B632;
+  --display:"Young Serif",Georgia,serif;
+  --body:"Instrument Sans","Segoe UI",system-ui,sans-serif;
+  --pad:clamp(20px,5vw,72px); --gap:clamp(72px,10vw,144px);
 }
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --paper:#0E1114; --surface:#161B20; --sunk:#12161A; --ink:#E8EBE7; --muted:#A0A7AE; --faint:#737B83;
-  --line:#262D34; --accent:#5DC0AC; --accent-ink:#0B1714; --accent-soft:#17302B; --live:#43C487; --frame:#20262C; --shadow:rgba(0,0,0,.45); color-scheme:dark}}
-:root[data-theme="dark"]{
-  --paper:#0E1114; --surface:#161B20; --sunk:#12161A; --ink:#E8EBE7; --muted:#A0A7AE; --faint:#737B83;
-  --line:#262D34; --accent:#5DC0AC; --accent-ink:#0B1714; --accent-soft:#17302B; --live:#43C487; --frame:#20262C; --shadow:rgba(0,0,0,.45); color-scheme:dark}
-
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-html{scroll-behavior:smooth}
-html.qa{scroll-behavior:auto}
-@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
-body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit}
-img{display:block;max-width:100%;height:auto}
-button{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
-.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
-.mono{font-family:var(--f-mono);font-size:12.5px;letter-spacing:.02em}
-.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
-h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;letter-spacing:-.02em}
-p{margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px;scrollbar-color:var(--plum) var(--line)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+::selection{background:var(--gold);color:var(--plum)}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;letter-spacing:-.015em;line-height:1.08}
+h2{font-size:clamp(34px,4.6vw,60px)}
+p{text-wrap:pretty}
+img{display:block;width:100%;height:auto}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:5px}
+a:hover{text-decoration-thickness:4px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px;box-shadow:0 0 0 3px var(--plum)}
+.wrap{max-width:1360px;margin-inline:auto;padding-inline:var(--pad)}
+.skip{position:absolute;left:-999px;top:0;z-index:60;background:var(--gold);color:var(--plum);padding:12px 18px}
+.skip:focus{left:0}
+.ico{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-/* ---------- header ---------- */
-.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:color-mix(in srgb,var(--paper) 86%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
-.top.scrolled{border-bottom-color:var(--line)}
-.top .wrap{display:flex;align-items:center;gap:16px;height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;white-space:nowrap}
-.brand{min-width:0}.brand span{overflow:hidden;text-overflow:ellipsis}.avatar{flex:none}
-.mark{width:32px;height:32px;border-radius:9px;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-family:var(--f-display);font-weight:800;font-size:14px;letter-spacing:-.04em}
-.nav{display:flex;gap:4px;margin-left:auto}
-.nav a{text-decoration:none;font-size:14.5px;color:var(--muted);padding:8px 12px;border-radius:999px;transition:color .15s,background .15s}
-.nav a:hover{color:var(--ink);background:var(--sunk)}
-.icon-btn{width:38px;height:38px;border-radius:999px;border:1px solid var(--line);background:var(--surface);display:grid;place-items:center;cursor:pointer;flex:none}
-.icon-btn:hover{border-color:var(--faint)}
-.icon-btn svg{width:17px;height:17px}
-@media (max-width:760px){.nav{display:none}.li-top{margin-left:auto}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border:0;border-radius:6px;background:var(--gold);color:var(--plum);font-weight:600;text-decoration:none;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#FFCB57}
+.btn.small{min-height:44px;padding:0 18px;font-size:15.5px}
 
-/* ---------- hero ---------- */
-.hero{padding-block:clamp(40px,7vw,88px) clamp(40px,6vw,72px)}
-.hero-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(28px,5vw,64px);align-items:center}
-.hero h1{font-size:clamp(40px,6.2vw,78px);line-height:.98;font-weight:700;margin-top:18px}
-.hero h1 em{font-style:normal;color:var(--accent)}
-.lede{font-size:clamp(17px,1.6vw,19px);color:var(--muted);max-width:34em;margin-top:22px}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.btn{display:inline-flex;align-items:center;gap:8px;height:46px;padding-inline:20px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px;border:1px solid var(--line);background:var(--surface);cursor:pointer;transition:transform .15s,border-color .15s}
-.btn:hover{transform:translateY(-1px);border-color:var(--faint)}
-.btn.primary{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.btn svg{width:16px;height:16px}
-.manifest{margin-top:36px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
-.manifest a{display:flex;align-items:center;gap:10px;padding:13px 4px;border-bottom:1px solid var(--line);text-decoration:none;min-width:0}
-.manifest a:nth-child(odd){border-right:1px solid var(--line);padding-right:14px}
-.manifest a:nth-child(even){padding-left:14px}
-.manifest span.d{font-family:var(--f-mono);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.manifest a:hover span.d{color:var(--accent)}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--live);flex:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--live) 22%,transparent)}
-.manifest small{margin-left:auto;color:var(--faint);font-family:var(--f-mono);font-size:11px;white-space:nowrap}
-@media (max-width:520px){.manifest{grid-template-columns:1fr}.manifest a:nth-child(odd){border-right:0;padding-right:4px}.manifest a:nth-child(even){padding-left:4px}}
+/* header */
+.top{position:sticky;top:0;z-index:40;background:var(--plum);color:var(--on-plum)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.brand{font-family:var(--display);font-size:20px;text-decoration:none;margin-right:auto;white-space:nowrap}
+.top nav{display:flex;gap:28px}
+.top nav a{text-decoration-color:transparent;font-size:16px;transition:text-decoration-color .2s}
+.top nav a:hover{text-decoration-color:var(--gold);text-decoration-thickness:2px}
+@media(max-width:820px){.top nav{display:none}}
+@media(max-width:420px){.brand{font-size:16px}.top .wrap{gap:12px}.top .btn{padding:0 13px;font-size:14.5px}}
 
-.stage{position:relative;aspect-ratio:1/0.86;max-width:100%}
-.stage .browser{position:absolute}
-.stage .s1{width:80%;left:0;top:2%;z-index:1}
-.stage .s2{width:78%;right:0;top:28%;z-index:2}
-.stage .phone{position:absolute;width:24%;left:44%;bottom:0;z-index:3}
-@media (prefers-reduced-motion: no-preference){
-  .stage > *{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
-  .stage .s2{animation-delay:.12s}.stage .phone{animation-delay:.26s}
+/* hero */
+.hero{background:var(--plum);color:var(--on-plum);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end}
+.hero-copy{padding-block:clamp(40px,5vw,88px);align-self:center}
+.hero h1{font-size:clamp(42px,5.3vw,84px);line-height:1.02;letter-spacing:-.025em}
+.hero .lede{font-size:clamp(18px,1.5vw,21px);color:var(--on-plum-2);max-width:35em;margin-top:28px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin-top:36px}
+.portrait{position:relative;align-self:stretch;min-height:520px;margin-right:calc((min(100vw,1360px) - 100vw)/2 - var(--pad))}
+.portrait img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 20%}
+.portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(to right,var(--plum),transparent 26%),linear-gradient(to bottom,var(--plum),transparent 20%)}
+@media(prefers-reduced-motion:no-preference){
+  .portrait{animation:open 1.3s cubic-bezier(.16,1,.3,1) both}
+  @keyframes open{from{clip-path:inset(0 0 0 45%);filter:brightness(.6)}to{clip-path:inset(0);filter:none}}
 }
-@keyframes rise{from{transform:translateY(22px) scale(.985);opacity:.35}to{transform:none;opacity:1}}
-@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.stage{max-width:640px}}
-
-/* ---------- frames ---------- */
-.browser{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 18px 44px -18px var(--shadow)}
-.bar{display:flex;align-items:center;gap:10px;height:30px;padding-inline:12px;background:var(--frame);border-bottom:1px solid var(--line)}
-.bar i{width:8px;height:8px;border-radius:50%;background:var(--faint);opacity:.45;flex:none}
-.bar i+i{margin-left:-4px}
-.bar .url{flex:1;min-width:0;height:18px;border-radius:5px;background:var(--surface);font-family:var(--f-mono);font-size:10.5px;color:var(--muted);display:flex;align-items:center;gap:6px;padding-inline:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.bar .url svg{width:9px;height:9px;flex:none}
-.browser img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;background:var(--sunk)}
-.phone{background:var(--ink);border-radius:26px;padding:6px;box-shadow:0 24px 50px -20px var(--shadow)}
-.phone img{border-radius:20px;width:100%;aspect-ratio:390/760;object-fit:cover;object-position:top;background:var(--sunk)}
-.zoom{cursor:zoom-in}
-
-/* ---------- section scaffolding ---------- */
-section{scroll-margin-top:72px}
-.sec{padding-block:clamp(56px,8vw,112px)}
-.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:clamp(28px,4vw,48px)}
-.sec-head h2{font-size:clamp(32px,4.4vw,54px);line-height:1.02;font-weight:700;margin-top:12px}
-.sec-head p{color:var(--muted);max-width:36em;justify-self:end}
-@media (max-width:760px){.sec-head{grid-template-columns:1fr}.sec-head p{justify-self:start}}
-.rule{border:0;border-top:1px solid var(--line);margin:0}
-
-/* ---------- index ---------- */
-.index{border-top:1px solid var(--ink)}
-.row{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1.6fr) minmax(0,1.6fr) auto;gap:20px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none;position:relative}
-.row h3{font-size:clamp(22px,2.4vw,30px);font-weight:600;transition:color .15s}
-.row .kind{color:var(--muted);font-size:15px}
-.row .stack{font-family:var(--f-mono);font-size:12.5px;color:var(--muted)}
-.row .go{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:all .2s}
-.row .go svg{width:16px;height:16px}
-.row:hover h3{color:var(--accent)}
-.row:hover .go{background:var(--ink);color:var(--paper);border-color:var(--ink);transform:rotate(-45deg)}
-@media (max-width:820px){.row{grid-template-columns:minmax(0,1fr) auto}.row .stack,.row .kind{grid-column:1}.row .go{grid-row:1/4;grid-column:2}}
-
-/* ---------- case studies ---------- */
-.case{padding-block:clamp(56px,8vw,112px);border-top:1px solid var(--line)}
-.case-top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
-.case h2{font-size:clamp(34px,5vw,64px);line-height:1;font-weight:700;margin-top:14px}
-.case .summary{font-size:clamp(17px,1.5vw,19px);color:var(--muted);margin-top:20px;max-width:36em}
-.live{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-family:var(--f-mono);font-size:13px;text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
-.live:hover{border-color:var(--accent);color:var(--accent)}
-.live svg{width:13px;height:13px}
-.meta{display:grid;gap:0;align-content:start;border-top:1px solid var(--line)}
-.meta > div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
-.meta > div > dt{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);padding-top:3px}
-.meta dd{margin:0;font-size:15px}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{font-family:var(--f-mono);font-size:11.5px;padding:3px 9px;border-radius:999px;background:var(--sunk);border:1px solid var(--line);white-space:nowrap}
-.lead-shot{margin-top:clamp(32px,4vw,52px)}
-.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(32px,4vw,48px);border-top:1px solid var(--line)}
-.feat li{list-style:none;padding:20px 22px 22px 0;border-bottom:1px solid var(--line)}
-.feat li+li{padding-left:22px;border-left:1px solid var(--line)}
-.feat li:nth-child(3n+1){border-left:0;padding-left:0}
-.feat h3{font-size:17px;font-weight:600;letter-spacing:-.01em;font-family:var(--f-body)}
-.feat p{color:var(--muted);font-size:14.5px;margin-top:6px}
-.feat{padding:0;margin-bottom:0}
-@media (max-width:860px){.feat{grid-template-columns:1fr}.feat li,.feat li+li{padding:18px 0;border-left:0}}
-.gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,1.6vw,20px);margin-top:clamp(28px,3vw,40px)}
-.gallery figure{margin:0;min-width:0}
-.gallery .w2{grid-column:span 2}.gallery .w3{grid-column:span 3}.gallery .w4{grid-column:span 4}
-.gallery .ph{grid-column:span 1;align-self:start}
-figcaption{font-size:13px;color:var(--muted);margin-top:10px}
-@media (max-width:860px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery .w2,.gallery .w3,.gallery .w4{grid-column:span 2}.gallery .ph{grid-column:span 1}}
-.case-top > *{min-width:0}
-@media (max-width:900px){.case-top{grid-template-columns:1fr}}
-
-/* ---------- LMS explorer ---------- */
-.explorer{margin-top:clamp(40px,5vw,64px);background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:clamp(16px,2.4vw,28px)}
-.ex-head{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between}
-.ex-head h3{font-size:clamp(22px,2.4vw,28px);font-weight:700}
-.seg{display:inline-flex;padding:4px;border-radius:999px;background:var(--sunk);border:1px solid var(--line);gap:2px}
-.seg button{border:0;background:transparent;padding:7px 14px;border-radius:999px;font-size:14px;cursor:pointer;color:var(--muted)}
-.seg button[aria-pressed="true"],.seg button[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px var(--shadow)}
-.ex-body{display:grid;grid-template-columns:260px minmax(0,1fr);gap:clamp(16px,2.4vw,28px);margin-top:20px}
-.screens{display:flex;flex-direction:column;gap:2px;min-width:0}
-.screens button{text-align:left;border:0;background:transparent;padding:10px 12px;border-radius:10px;cursor:pointer;display:grid;gap:2px}
-.screens button b{font-weight:500;font-size:14.5px}
-.screens button span{font-size:12.5px;color:var(--muted);line-height:1.4}
-.screens button:hover{background:var(--sunk)}
-.screens button[aria-current="true"]{background:var(--accent-soft)}
-.screens button[aria-current="true"] b{color:var(--accent)}
-.viewer{min-width:0}
-.viewer .browser img{transition:opacity .25s}
-.viewer .note{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;margin-top:12px;font-size:13px;color:var(--muted)}
-.theme-seg[hidden]{display:none}
-@media (max-width:860px){.ex-body{grid-template-columns:1fr}.screens{flex-direction:row;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}.screens button{flex:none;max-width:210px}}
-.disclaim{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--muted);margin-top:18px;padding:12px 14px;border-radius:12px;background:var(--sunk)}
-.disclaim svg{width:16px;height:16px;flex:none;margin-top:2px;color:var(--accent)}
-
-/* ---------- stack ---------- */
-.stack-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1px solid var(--ink)}
-.group{padding:24px 28px 26px 0;border-bottom:1px solid var(--line)}
-.group:nth-child(even){padding-left:28px;padding-right:0;border-left:1px solid var(--line)}
-.group h3{font-size:20px;font-weight:600}
-.group p.g{color:var(--muted);font-size:14.5px;margin-top:4px}
-.skills{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:0}
-.skills li{display:flex;align-items:baseline;gap:12px;padding:8px 0;border-top:1px dashed var(--line);min-width:0}
-.skills li b{font-weight:500;font-size:15px}
-.skills li .used{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
-.tag{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.04em;padding:1px 6px;border-radius:4px;border:1px solid var(--line);color:var(--muted)}
-.legend{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:18px;font-size:13px;color:var(--muted)}
-@media (max-width:760px){.stack-grid{grid-template-columns:1fr}.group,.group:nth-child(even){padding:22px 0;border-left:0}}
-
-/* ---------- about / contact ---------- */
-.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
-.avatar{width:36px;height:36px;border-radius:50%;object-fit:cover;border:1px solid var(--line);background:var(--sunk)}
-.portrait{margin:0 0 28px;max-width:340px;position:relative}
-.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;background:var(--sunk);box-shadow:0 20px 44px -22px var(--shadow)}
-.portrait figcaption{display:flex;align-items:center;gap:8px;font-family:var(--f-mono);font-size:12px;color:var(--muted);margin-top:12px}
-@media (max-width:860px){.portrait{max-width:280px}}
-.about .big{font-family:var(--f-display);font-size:clamp(26px,3vw,38px);line-height:1.15;font-weight:600;letter-spacing:-.015em;text-wrap:balance}
-.about .body{display:grid;gap:16px;align-content:start;color:var(--muted);font-size:16.5px}
-.about .body strong{color:var(--ink);font-weight:500}
-.steps{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:0;border-top:1px solid var(--line)}
-.steps li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;padding:12px 0;border-bottom:1px solid var(--line);color:var(--ink);font-size:15px}
-.steps li span{font-family:var(--f-mono);font-size:12px;color:var(--accent);padding-top:3px}
-@media (max-width:860px){.about{grid-template-columns:1fr}}
-
-.contact{background:var(--ink);color:var(--paper);border-radius:28px;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
-.contact h2{font-size:clamp(34px,5vw,62px);line-height:1;font-weight:700}
-.contact p{color:color-mix(in srgb,var(--paper) 70%,transparent);margin-top:16px;max-width:30em}
-.mailbox{display:grid;gap:10px}
-.mailbox label{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:color-mix(in srgb,var(--paper) 60%,transparent)}
-.mailrow{display:flex;gap:8px;min-width:0}
-.mailrow input{flex:1;min-width:0;height:50px;border-radius:12px;border:1px solid color-mix(in srgb,var(--paper) 22%,transparent);background:color-mix(in srgb,var(--paper) 7%,transparent);color:var(--paper);font-family:var(--f-mono);font-size:14px;padding-inline:14px}
-.mailrow button{height:50px;padding-inline:18px;border-radius:12px;border:0;background:var(--paper);color:var(--ink);font-weight:600;cursor:pointer;white-space:nowrap}
-.mailrow button:hover{opacity:.9}
-.mailbox a{color:var(--paper);font-size:14px}
-.mailbox a.li-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:50px;margin-top:6px;border-radius:12px;border:1px solid color-mix(in srgb,var(--paper) 22%,transparent);text-decoration:none;font-weight:600;font-size:15px;transition:background .15s}
-.mailbox a.li-btn:hover{background:color-mix(in srgb,var(--paper) 10%,transparent)}
-.mailbox a.li-btn svg{width:18px;height:18px}
-.top .li-top{width:38px;height:38px;border-radius:999px;border:1px solid var(--line);background:var(--surface);display:grid;place-items:center;flex:none;color:var(--ink)}
-.top .li-top:hover{border-color:var(--faint)}
-.top .li-top svg{width:16px;height:16px}
-@media (max-width:860px){.contact{grid-template-columns:1fr}}
-footer{padding-block:36px 48px;color:var(--faint);font-size:13px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
-
-/* ---------- reveal & lightbox ---------- */
-@media (prefers-reduced-motion: no-preference){
-  .pre{transform:translateY(28px);opacity:.55}
-  .rv{transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .8s}
+.proof{border-top:1px solid #573650}
+.proof .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;padding-block:24px;align-items:baseline}
+.proof p{color:var(--on-plum-2)}
+.proof ul{display:flex;flex-wrap:wrap;gap:10px 32px}
+.proof a{display:inline-flex;align-items:center;gap:7px;font-weight:500}
+@media(max-width:820px){
+  .hero-grid{grid-template-columns:1fr;gap:0}
+  .hero-copy{padding-bottom:12px}
+  .portrait{min-height:0;aspect-ratio:1/1.02;margin-inline:calc(var(--pad) * -1)}
+  .portrait::after{background:linear-gradient(to bottom,var(--plum),transparent 24%)}
 }
-.lb{position:fixed;inset:0;z-index:100;background:rgba(8,10,12,.86);display:grid;place-items:center;padding:clamp(12px,4vw,48px);padding-top:calc(env(safe-area-inset-top,0px) + clamp(12px,4vw,48px))}
-.lb img{max-height:84vh;width:auto;max-width:100%;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
-.lb figcaption{color:#D5D9DD;text-align:center;margin-top:14px;font-size:14px}
-.lb button{position:absolute;top:calc(env(safe-area-inset-top,0px) + 14px);right:14px;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;cursor:pointer;font-size:20px}
+
+/* problems */
+.fit{padding-block:var(--gap)}
+.fit h2{max-width:15em}
+.fit dl{margin-top:clamp(36px,5vw,64px);border-top:2px solid var(--ink)}
+.fit dl>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:8px clamp(24px,5vw,80px);padding-block:26px;border-bottom:1px solid var(--line)}
+.fit dt{font-family:var(--display);font-size:clamp(21px,2vw,27px);line-height:1.25}
+.fit dd{color:var(--muted);max-width:36em}
+.fit dd a{white-space:nowrap;color:var(--ink);font-weight:500}
+@media(max-width:720px){.fit dl>div{grid-template-columns:1fr}}
+
+/* work */
+.work-intro{padding-bottom:clamp(40px,5vw,72px);display:grid;gap:18px}
+.work-intro p{color:var(--muted);max-width:40em;font-size:19px}
+.case{padding-bottom:var(--gap)}
+.case-head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px clamp(28px,5vw,80px);align-items:end;margin-bottom:clamp(28px,3.4vw,48px)}
+.case-head h3{font-size:clamp(30px,3.7vw,50px)}
+.case-head .name{font-weight:600;margin-bottom:12px}
+.case-head p.sum{color:var(--muted);max-width:38em}
+@media(max-width:820px){.case-head{grid-template-columns:1fr}}
+.shot{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--white);cursor:zoom-in;box-shadow:0 22px 44px -28px rgba(43,22,40,.42);transition:box-shadow .3s}
+.shot:hover{box-shadow:0 30px 54px -24px rgba(43,22,40,.6)}
+.shot img{aspect-ratio:16/10;object-fit:cover;object-position:top}
+.shot.tall img{aspect-ratio:390/780}
+figcaption{margin-top:14px;font-size:16px;color:var(--muted)}
+figcaption b{color:var(--ink);font-weight:600}
+.pair{display:grid;gap:clamp(20px,2.6vw,36px);align-items:start}
+.pair.even{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pair.lead{grid-template-columns:minmax(0,2.02fr) minmax(0,1fr)}
+.pair.phone{grid-template-columns:minmax(0,3.15fr) minmax(0,1fr)}
+.stack{display:grid;gap:clamp(20px,2.6vw,32px)}
+@media(max-width:720px){.pair.even,.pair.lead{grid-template-columns:1fr}.pair.phone{grid-template-columns:1fr}.pair.phone .tall{max-width:220px}}
+.gains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(24px,4vw,56px);margin-top:clamp(30px,4vw,52px)}
+.gains b{display:block;font-weight:600;font-size:18px;margin-bottom:4px}
+.gains li{color:var(--muted)}.gains b{color:var(--ink)}
+@media(max-width:820px){.gains{grid-template-columns:1fr}}
+.foot{display:flex;flex-wrap:wrap;gap:14px 36px;margin-top:32px;align-items:start}
+.foot>a{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+details{color:var(--muted);max-width:52em}
+summary{cursor:pointer;color:var(--ink)}
+summary::marker{color:#9A6B00}
+details p{margin-top:8px;font-size:16px}
+
+/* LMS walkthrough */
+.tour{background:var(--plum);color:var(--on-plum);border-radius:12px;padding:clamp(18px,2.6vw,36px)}
+.tour-top{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;margin-bottom:24px}
+.tour-top p{font-family:var(--display);font-size:clamp(21px,2vw,27px);line-height:1.2}
+.roles{display:flex;gap:6px;flex-wrap:wrap}
+.roles button{min-height:44px;padding:0 18px;border:1px solid #6A4762;border-radius:6px;background:transparent;transition:background .2s}
+.roles button:hover{background:var(--plum-2)}
+.roles button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--plum);font-weight:600}
+.tour-body{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:clamp(18px,2.6vw,36px)}
+.screens{display:flex;flex-direction:column}
+.screens button{text-align:left;border:0;border-bottom:1px solid #4D2F47;background:none;padding:11px 0;min-height:44px;color:var(--on-plum-2);transition:color .2s}
+.screens button:hover{color:var(--on-plum)}
+.screens button[aria-current=true]{color:var(--gold);font-weight:600}
+.tour .shot{border-color:#573650;box-shadow:none}
+.tour .shot img{transition:opacity .3s}
+.tour .cap{margin-top:14px;min-height:1.6em}
+.demo{margin-top:20px;color:var(--on-plum-2);font-size:15.5px;max-width:62em}
+@media(max-width:900px){
+  .tour-body{grid-template-columns:minmax(0,1fr)}
+  .screens{flex-direction:row;overflow-x:auto;gap:20px;scrollbar-width:thin;scrollbar-color:#6A4762 transparent}
+  .screens button{flex:none;white-space:nowrap}
+}
+
+/* newer */
+.newer{background:var(--white);border-block:1px solid var(--line);padding-block:var(--gap)}
+.newer h2{margin-bottom:clamp(32px,4vw,56px)}
+.newer h3{font-size:clamp(24px,2.4vw,32px);line-height:1.2;margin-bottom:10px}
+.newer p{color:var(--muted);max-width:38em}
+.newer .pair+.pair,.newer .post{margin-top:clamp(44px,5.5vw,84px)}
+.newer .side{align-items:center;grid-template-columns:minmax(0,2.02fr) minmax(0,1fr)}
+.clip{display:block;width:100%;height:auto;aspect-ratio:16/10;border:1px solid var(--line);border-radius:8px;background:var(--white);box-shadow:0 22px 44px -28px rgba(43,22,40,.42)}
+.even .clip{margin-bottom:22px}
+.slides{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.6vw,22px);margin-top:28px}
+.slides .shot img{aspect-ratio:4/5}
+.slides+.slides{margin-top:clamp(10px,1.6vw,22px)}
+.slides.two{grid-template-columns:repeat(2,minmax(0,1fr))}.slides.two .shot img{aspect-ratio:1}
+@media(max-width:820px){.newer .side{grid-template-columns:1fr}}
+
+/* about */
+.about{padding-block:var(--gap);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px clamp(32px,7vw,112px)}
+.about .say{display:grid;gap:18px;margin-top:28px;max-width:36em}
+.about h3{font-size:27px;margin-bottom:14px}
+.about ol{counter-reset:s}
+.about ol li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;padding-block:18px;border-top:1px solid var(--line)}
+.about ol li::before{content:counter(s);font-family:var(--display);font-size:22px;line-height:1.2;color:#8A5F00}
+.about ol b{display:block;font-weight:600}
+.about ol span{color:var(--muted)}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:var(--gold);color:var(--plum);padding-block:clamp(64px,9vw,128px)}
+.contact h2{font-size:clamp(40px,6.4vw,88px);max-width:11em;line-height:1.02}
+.contact .wrap>p{font-size:clamp(18px,1.5vw,21px);max-width:34em;margin-top:24px}
+.contact .actions{margin-top:36px}
+.contact .btn{background:var(--plum);color:var(--on-plum)}
+.contact .btn:hover{background:#452640}
+.contact a:not(.btn),.contact .copy{text-decoration:underline;text-decoration-color:var(--plum);text-decoration-thickness:2px;text-underline-offset:5px;font-weight:600}
+.contact .copy{background:none;border:0;padding:10px 0}
+.contact :focus-visible{outline-color:var(--plum);box-shadow:none}
+.contact ::selection{background:var(--plum);color:var(--gold)}
+footer{background:var(--plum);color:var(--on-plum-2);font-size:15.5px;padding-block:32px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between}
+footer span{max-width:44em}
+
+/* enlarged screenshot */
+.lb{width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:clamp(12px,3vw,40px);background:rgba(28,13,26,.95);color:var(--on-plum)}
+.lb[open]{display:grid;place-content:center;justify-items:center;gap:14px}
+.lb img{width:auto;max-width:100%;max-height:82vh;border-radius:8px}
+.lb button{position:fixed;top:16px;right:16px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="out" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol></svg>
 
-
-<header class="top" id="top">
+<header class="top">
   <div class="wrap">
-    <a class="brand" href="#hero"><img class="avatar" src="img/varrshan-avatar.webp" alt="" width="36" height="36"><span>Varrshan Sureshkumar</span></a>
-    <nav class="nav" aria-label="Sections">
-      <a href="#work">Work</a><a href="#lms">LMS</a><a href="#stack">Stack</a><a href="#about">About</a><a href="#contact">Contact</a>
-    </nav>
-    <a class="li-top" id="linkedinTop" href="https://www.linkedin.com/in/varrshan-sureshkumar-2b05b3184/" target="_blank" rel="noopener" aria-label="LinkedIn profile" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
-    <button class="icon-btn theme" id="themeBtn" aria-label="Switch colour theme" title="Switch colour theme">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-    </button>
+    <a class="brand" href="#main">Varrshan Sureshkumar</a>
+    <nav aria-label="Sections"><a href="#fit">What I solve</a><a href="#work">Work</a><a href="#about">About</a></nav>
+    <a class="btn small" href="#contact">Start a project</a>
   </div>
 </header>
 
-<main>
-<!-- HERO -->
-<section class="hero" id="hero">
+<main id="main">
+<section class="hero">
   <div class="wrap hero-grid">
-    <div>
-      <div class="eyebrow">Full-stack developer · Colombo, Sri Lanka</div>
-      <h1>I build the software a <em>college</em> runs on.</h1>
-      <p class="lede">A learning management system used daily by students, lecturers and administrators, two admissions websites with their own staff dashboards, and a tuition-academy platform. Designed, built, deployed and maintained end to end.</p>
-      <div class="cta-row">
-        <a class="btn primary" href="#work">See the work
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
-        <a class="btn" href="#contact">Get in touch</a>
-      </div>
-      <div class="manifest" aria-label="Live deployments">
-        <a href="https://lms.aspirecollege.lk/login" target="_blank" rel="noopener"><span class="dot"></span><span class="d">lms.aspirecollege.lk</span><small>Vercel</small></a>
-        <a href="https://aspirecollege.lk/" target="_blank" rel="noopener"><span class="dot"></span><span class="d">aspirecollege.lk</span><small>Cloudflare</small></a>
-        <a href="https://aspireacademy.com.lk/" target="_blank" rel="noopener"><span class="dot"></span><span class="d">aspireacademy.com.lk</span><small>Vercel</small></a>
-        <a href="https://aspirecollege.online/" target="_blank" rel="noopener"><span class="dot"></span><span class="d">aspirecollege.online</span><small>Netlify + Render</small></a>
-      </div>
+    <div class="hero-copy">
+      <h1>Business software, built by someone who runs a business.</h1>
+      <p class="lede">I'm Varrshan, Director of Aspire Academy in Colombo. I design, build and look after the platforms that a college, a tuition academy and an online campus use to win students, take payments and run their day.</p>
+      <div class="actions"><a class="btn" href="#contact">Start a project</a><a href="#work">See the work</a></div>
     </div>
-    <div class="stage" aria-hidden="false">
-      <div class="browser s1 zoom" data-full="img/college-home.webp" data-cap="Aspire College website, home">
-        <div class="bar"><i></i><i></i><i></i><div class="url">aspirecollege.lk</div></div>
-        <img src="img/college-home.webp" alt="Aspire College website home page with a departure-board style headline" width="1600" height="1000" fetchpriority="high">
-      </div>
-      <div class="browser s2 zoom" data-full="img/lms-admin.webp" data-cap="Aspire LMS, admin overview">
-        <div class="bar"><i></i><i></i><i></i><div class="url">lms.aspirecollege.lk/admin</div></div>
-        <img src="img/lms-admin.webp" alt="Aspire LMS admin overview dashboard with enrolment chart" width="1600" height="1000">
-      </div>
-      <div class="phone zoom" data-full="img/lms-student-mobile.webp" data-cap="Aspire LMS student dashboard on a phone">
-        <img src="img/lms-student-mobile.webp" alt="Aspire LMS student dashboard on mobile" width="780" height="1688">
-      </div>
-    </div>
+    <div class="portrait"><img src="img/varrshan-portrait.webp" alt="Varrshan Sureshkumar" width="800" height="1000" fetchpriority="high"></div>
   </div>
-</section>
-
-<!-- INDEX -->
-<section class="sec" id="work" style="padding-top:clamp(24px,4vw,48px)">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><div class="eyebrow">Selected work</div><h2>Four platforms, all in production.</h2></div>
-      <p>Each one replaced spreadsheets, paper forms or a dated site for a real education business. The screenshots below were captured from the live sites and from local builds of the code.</p>
-    </div>
-    <div class="index">
-      <a class="row" href="#lms"><h3>Aspire College LMS</h3><span class="kind">Learning management system · 3 portals</span><span class="stack">Next.js 16 · Prisma · PostgreSQL</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="row" href="#college"><h3>Aspire College website</h3><span class="kind">Admissions site, AI assistant, staff dashboard</span><span class="stack">Next.js · Cloudflare D1 + R2</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="row" href="#academy"><h3>Aspire Academy</h3><span class="kind">Tuition platform with student &amp; admin portals</span><span class="stack">React 19 · Supabase · Vercel</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="row" href="#campus"><h3>Aspire Campus</h3><span class="kind">International online admissions &amp; payments</span><span class="stack">React · Express · Stripe</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-    </div>
-  </div>
-</section>
-
-<!-- CASE: LMS -->
-<section class="case" id="lms">
-  <div class="wrap">
-    <div class="case-top">
-      <div>
-        <div class="eyebrow">Case study · Learning management system</div>
-        <h2>Aspire College LMS</h2>
-        <p class="summary">One system for the whole academic year at a Pearson BTEC college: timetables, attendance, assignment drafts, marking, results release and lecture recordings. Every submission and result passes through an admin approval step before anyone else sees it, which is how the college runs its quality assurance.</p>
-        <a class="live" href="https://lms.aspirecollege.lk/login" target="_blank" rel="noopener"><span class="dot"></span>lms.aspirecollege.lk
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-      </div>
-      <dl class="meta">
-        <div><dt>Role</dt><dd>Product, design, full-stack build, deployment and support</dd></div>
-        <div><dt>Users</dt><dd>Super admins, registrars, lecturers and students</dd></div>
-        <div><dt>Stack</dt><dd><div class="chips"><span class="chip">Next.js 16</span><span class="chip">TypeScript</span><span class="chip">Prisma 7</span><span class="chip">PostgreSQL (Neon)</span><span class="chip">Auth.js v5</span><span class="chip">Tailwind 4</span><span class="chip">shadcn/ui</span><span class="chip">Recharts</span><span class="chip">Zod</span></div></dd></div>
-        <div><dt>Infra</dt><dd>Vercel, Cloudflare R2 and Vercel Blob storage, Microsoft Graph for Teams, SMTP email, scheduled reminder jobs</dd></div>
-      </dl>
-    </div>
-
-    <ul class="feat">
-      <li><h3>Approval-first workflow</h3><p>Draft 1 → Draft 2 → Final for Pearson units. Admin approves submissions before marking and approves grades before release, with a live pipeline view per student.</p></li>
-      <li><h3>Class allocation to timetable</h3><p>Admins allocate sessions per batch and semester; lecturer and student timetables, calendars and printable PDFs generate from that one source.</p></li>
-      <li><h3>QR and Teams attendance</h3><p>Lecturers open a short-lived QR code in class. Online students are matched from the Teams attendance report, with a reconcile screen for names that don't match.</p></li>
-      <li><h3>Recordings with access rules</h3><p>Class recordings unlock for students who attended; others request access and admins decide. Playback uses signed, heartbeat-checked sessions.</p></li>
-      <li><h3>Security built in</h3><p>Role checks in the route proxy and again in every server action, per-request CSP nonces, account lockout after repeated failed sign-ins, forced password change.</p></li>
-      <li><h3>A dashboard students open</h3><p>Aspire Buddy check-ins, learning streaks and a joke of the day sit next to the next class and due work. Distress messages raise a private alert for staff.</p></li>
+  <div class="proof"><div class="wrap">
+    <p>Live today, open any of them:</p>
+    <ul>
+      <li><a href="https://lms.aspirecollege.lk/login" target="_blank" rel="noopener">Aspire College LMS <svg class="ico"><use href="#out"/></svg></a></li>
+      <li><a href="https://aspirecollege.lk/" target="_blank" rel="noopener">Aspire College <svg class="ico"><use href="#out"/></svg></a></li>
+      <li><a href="https://aspireacademy.com.lk/" target="_blank" rel="noopener">Aspire Academy <svg class="ico"><use href="#out"/></svg></a></li>
+      <li><a href="https://aspirecollege.online/" target="_blank" rel="noopener">Aspire Campus <svg class="ico"><use href="#out"/></svg></a></li>
     </ul>
+  </div></div>
+</section>
 
-    <!-- Explorer -->
-    <div class="explorer" id="explorer">
-      <div class="ex-head">
-        <h3>Inside the LMS</h3>
-        <div style="display:flex;flex-wrap:wrap;gap:10px">
-          <div class="seg" role="tablist" aria-label="Portal">
-            <button role="tab" id="tab-admin" aria-selected="true" data-role="admin">Admin</button>
-            <button role="tab" id="tab-lecturer" aria-selected="false" data-role="lecturer">Lecturer</button>
-            <button role="tab" id="tab-student" aria-selected="false" data-role="student">Student</button>
-          </div>
-          <div class="seg theme-seg" id="shotTheme" aria-label="Screenshot theme">
-            <button id="shot-light" aria-pressed="true" data-mode="light">Light</button>
-            <button id="shot-dark" aria-pressed="false" data-mode="dark">Dark</button>
+<section class="fit" id="fit">
+  <div class="wrap">
+    <h2>If any of this sounds like your business, I have built the answer before.</h2>
+    <dl>
+      <div><dt>Visitors look at the website, then leave.</dt><dd>A site that guides people to the right option and takes the application on the spot. <a href="#college">See Aspire College</a></dd></div>
+      <div><dt>Approvals are lost in email and chat.</dt><dd>One queue where the right person signs off before anything goes out. <a href="#lms">See the LMS</a></dd></div>
+      <div><dt>Customers abroad can't sign up and pay online.</dt><dd>Enquiry, documents, card payment and account access in one flow. <a href="#campus">See Aspire Campus</a></dd></div>
+      <div><dt>Billing and follow-ups live in spreadsheets.</dt><dd>Internal tools for fees, leads and team work, shaped around how your staff already operate. <a href="#newer">See the newer work</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="work-intro">
+      <h2>Four platforms, all live</h2>
+      <p>Each one replaced spreadsheets, paper forms or a dated site at a real education business. I handled them from the first conversation to the support after launch.</p>
+    </div>
+
+    <article class="case" id="lms">
+      <div class="case-head">
+        <div><p class="name">Aspire College LMS</p><h3>A whole academic year, run from one place</h3></div>
+        <p class="sum">Timetables, attendance, assignments, marking, results and lecture recordings for a Pearson BTEC college. Every submission and result passes an approval step before anyone else sees it, which is how the college runs its quality assurance.</p>
+      </div>
+      <div class="tour">
+        <div class="tour-top">
+          <p>Take a look inside</p>
+          <div class="roles" role="group" aria-label="Choose whose view to see">
+            <button type="button" data-role="admin" aria-pressed="true">Management</button>
+            <button type="button" data-role="lecturer" aria-pressed="false">Lecturer</button>
+            <button type="button" data-role="student" aria-pressed="false">Student</button>
           </div>
         </div>
-      </div>
-      <div class="ex-body">
-        <div class="screens" id="screens" aria-label="Screens"></div>
-        <div class="viewer">
-          <div class="browser zoom" id="exFrame">
-            <div class="bar"><i></i><i></i><i></i><div class="url" id="exUrl">lms.aspirecollege.lk/admin</div></div>
-            <img id="exImg" src="img/lms-admin.webp" alt="" width="1600" height="1000">
+        <div class="tour-body">
+          <div class="screens" id="screens"></div>
+          <div>
+            <button type="button" class="shot" id="tourShot" data-cap="College overview"><img id="tourImg" src="img/lms-admin.webp" alt="Management view: college overview" width="1600" height="1000"></button>
+            <p class="cap" id="tourCap" aria-live="polite">Headcounts, pending approvals and enrolment by programme.</p>
           </div>
-          <div class="note"><span id="exCap"></span><span class="mono" id="exCount"></span></div>
+        </div>
+        <p class="demo">The live system holds real student records, so these screens show the same software with fictional students.</p>
+      </div>
+      <ul class="gains">
+        <li><b>Nothing goes out unchecked</b>Management approves work before marking and grades before release.</li>
+        <li><b>One schedule, no retyping</b>Allocate a class once and every lecturer and student timetable follows from it.</li>
+        <li><b>Attendance without paper</b>Students scan a code in class. Online attendance is matched from Microsoft Teams.</li>
+      </ul>
+      <div class="foot">
+        <a href="https://lms.aspirecollege.lk/login" target="_blank" rel="noopener">Visit the live sign-in page <svg class="ico"><use href="#out"/></svg></a>
+        <details><summary>For your technical team</summary><p>Next.js 16, TypeScript, Prisma 7, PostgreSQL (Neon), Auth.js, Tailwind. Hosted on Vercel with Cloudflare R2 and Vercel Blob storage, Microsoft Graph for Teams. Role checks on every server action, account lockout, forced password change, signed recording playback.</p></details>
+      </div>
+    </article>
+
+    <article class="case" id="college">
+      <div class="case-head">
+        <div><p class="name">Aspire College website</p><h3>A website with one job: turn a visitor into an applicant</h3></div>
+        <p class="sum">Aviation is the college's signature, so the site borrows from airports: a departure board, boarding passes and bag tags. Behind the charm, every page leads towards an application.</p>
+      </div>
+      <div class="pair lead">
+        <figure><button type="button" class="shot" data-cap="Aspire College home page"><img src="img/college-home.webp" alt="Aspire College home page with a departure-board headline reading Study Aviation" loading="lazy" width="1600" height="1000"></button><figcaption><b>What visitors see.</b> A first impression that belongs to this college and no other.</figcaption></figure>
+        <div class="stack">
+          <figure><button type="button" class="shot" data-cap="Level finder styled as a boarding pass"><img src="img/college-pathway.webp" alt="Level finder styled as a boarding pass" loading="lazy" width="1600" height="1000"></button><figcaption>Pick what you hold, find where you can enter.</figcaption></figure>
+          <figure><button type="button" class="shot" data-cap="Admissions dashboard, demo records"><img src="img/college-admin.webp" alt="Admissions dashboard listing applications and their status" loading="lazy" width="1600" height="1000"></button><figcaption><b>What staff see.</b> Every application in one list (demo records).</figcaption></figure>
         </div>
       </div>
-      <p class="disclaim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
-      The live LMS holds real student records, so these screens come from a local build of the same code running on a fictional demo cohort. The sign-in page is captured from the live site.</p>
-    </div>
-
-    <div class="gallery">
-      <figure class="w3"><div class="browser zoom" data-full="img/lms-login.webp" data-cap="Live sign-in page"><div class="bar"><i></i><i></i><i></i><div class="url">lms.aspirecollege.lk/login</div></div><img src="img/lms-login.webp" alt="Aspire LMS sign-in page" loading="lazy" width="1600" height="1000"></div><figcaption>Sign-in: students use their Student ID, staff use email.</figcaption></figure>
-      <figure class="w3"><div class="browser zoom" data-full="img/lms-lecturer-timetable-dark.webp" data-cap="Lecturer timetable, dark theme"><div class="bar"><i></i><i></i><i></i><div class="url">lms.aspirecollege.lk/lecturer/timetable</div></div><img src="img/lms-lecturer-timetable-dark.webp" alt="Lecturer timetable calendar in dark theme" loading="lazy" width="1600" height="1000"></div><figcaption>Every portal ships with a dark theme.</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- CASE: COLLEGE -->
-<section class="case" id="college">
-  <div class="wrap">
-    <div class="case-top">
-      <div>
-        <div class="eyebrow">Case study · Admissions website</div>
-        <h2>Aspire College website</h2>
-        <p class="summary">A rebuild of the college's public site around one job: turn a visitor into an application. Aviation is the college's signature, so the design borrows from airports — a split-flap departure board in the hero, programmes listed as departures, and a boarding-pass level finder that tells applicants where their current qualifications let them enter.</p>
-        <a class="live" href="https://aspirecollege.lk/" target="_blank" rel="noopener"><span class="dot"></span>aspirecollege.lk
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <ul class="gains">
+        <li><b>An assistant that hands over leads</b>An AI assistant answers programme questions and passes interested visitors to admissions for a call back.</li>
+        <li><b>Applications with documents</b>Applicants upload certificates in three steps. Files go to private storage.</li>
+        <li><b>Quick to extend</b>A new programme is a new entry in one file, and its pages are created from it.</li>
+      </ul>
+      <div class="foot">
+        <a href="https://aspirecollege.lk/" target="_blank" rel="noopener">Visit aspirecollege.lk <svg class="ico"><use href="#out"/></svg></a>
+        <details><summary>For your technical team</summary><p>Next.js 16 static export, TypeScript, Cloudflare Pages Functions, D1 and R2, assistant built on Claude. Staff sign in with a password and an authenticator code.</p></details>
       </div>
-      <dl class="meta">
-        <div><dt>Role</dt><dd>Information architecture, design system, build and deployment</dd></div>
-        <div><dt>Scope</dt><dd>10 programmes across aviation, business, digital, travel and logistics</dd></div>
-        <div><dt>Stack</dt><dd><div class="chips"><span class="chip">Next.js 16 static export</span><span class="chip">TypeScript</span><span class="chip">Cloudflare Pages Functions</span><span class="chip">D1</span><span class="chip">R2</span><span class="chip">Anthropic SDK</span></div></dd></div>
-        <div><dt>Infra</dt><dd>Cloudflare Pages with per-page security headers; applicant documents in a private R2 bucket</dd></div>
-      </dl>
-    </div>
-    <div class="lead-shot browser zoom" data-full="img/college-course.webp" data-cap="HND in Aviation Management course page">
-      <div class="bar"><i></i><i></i><i></i><div class="url">aspirecollege.lk/courses/hnd-aviation</div></div>
-      <img src="img/college-course.webp" alt="HND in Aviation Management course page with a boarding pass summary card" loading="lazy" width="1600" height="1000">
-    </div>
-    <ul class="feat">
-      <li><h3>Data-driven catalogue</h3><p>One courses file generates every category page and course page. Adding a programme is a data entry, never a new route.</p></li>
-      <li><h3>Captain Aspi, the AI assistant</h3><p>A chat assistant built on Claude answers programme questions and hands warm leads to admissions as call-back requests.</p></li>
-      <li><h3>Applications with documents</h3><p>A three-step application uploads certificates to private storage. Staff review everything in an admissions dashboard behind password plus authenticator code.</p></li>
-    </ul>
-    <div class="gallery">
-      <figure class="w3"><div class="browser zoom" data-full="img/college-pathway.webp" data-cap="Boarding-pass level finder"><div class="bar"><i></i><i></i><i></i><div class="url">aspirecollege.lk</div></div><img src="img/college-pathway.webp" alt="Level finder styled as a boarding pass" loading="lazy" width="1600" height="1000"></div><figcaption>Level finder: pick what you hold, get your entry point.</figcaption></figure>
-      <figure class="w3"><div class="browser zoom" data-full="img/college-careers.webp" data-cap="Graduate employers as luggage tags"><div class="bar"><i></i><i></i><i></i><div class="url">aspirecollege.lk</div></div><img src="img/college-careers.webp" alt="Airline employers shown as luggage tags" loading="lazy" width="1600" height="1000"></div><figcaption>Where graduates work, shown as bag tags.</figcaption></figure>
-      <figure class="w2"><div class="browser zoom" data-full="img/college-programmes.webp" data-cap="Programmes overview"><div class="bar"><i></i><i></i><i></i><div class="url">aspirecollege.lk/programmes</div></div><img src="img/college-programmes.webp" alt="Programmes overview with three pathways" loading="lazy" width="1600" height="1000"></div><figcaption>Three pathways, one college.</figcaption></figure>
-      <figure class="w2"><div class="browser zoom" data-full="img/college-iata.webp" data-cap="IATA diplomas page"><div class="bar"><i></i><i></i><i></i><div class="url">aspirecollege.lk/iata</div></div><img src="img/college-iata.webp" alt="IATA diplomas page" loading="lazy" width="1600" height="1000"></div><figcaption>IATA training centre page.</figcaption></figure>
-      <figure class="w2"><div class="browser zoom" data-full="img/college-admin.webp" data-cap="Admissions dashboard (demo records)"><div class="bar"><i></i><i></i><i></i><div class="url">aspirecollege.lk/admin</div></div><img src="img/college-admin.webp" alt="Admissions dashboard listing applications with documents and status" loading="lazy" width="1600" height="1000"></div><figcaption>Admissions dashboard, shown with demo records.</figcaption></figure>
-      <figure class="w4"><div class="browser zoom" data-full="img/college-graduation.webp" data-cap="Graduation page"><div class="bar"><i></i><i></i><i></i><div class="url">aspirecollege.lk/graduation</div></div><img src="img/college-graduation.webp" alt="Graduation page with full-bleed photography" loading="lazy" width="1600" height="1000"></div><figcaption>Full-bleed photography, serif display type, one accent colour.</figcaption></figure>
-      <figure class="ph"><div class="phone zoom" data-full="img/college-mobile.webp" data-cap="Home on mobile"><img src="img/college-mobile.webp" alt="College home on a phone" loading="lazy" width="780" height="1688"></div><figcaption>Mobile-first.</figcaption></figure>
-      <figure class="ph"><div class="phone zoom" data-full="img/lms-login-mobile.webp" data-cap="LMS sign-in on mobile"><img src="img/lms-login-mobile.webp" alt="LMS sign-in page on a phone" loading="lazy" width="780" height="1688"></div><figcaption>LMS sign-in, phone.</figcaption></figure>
-    </div>
-  </div>
-</section>
+    </article>
 
-<!-- CASE: ACADEMY -->
-<section class="case" id="academy">
-  <div class="wrap">
-    <div class="case-top">
-      <div>
-        <div class="eyebrow">Case study · Tuition platform</div>
-        <h2>Aspire Academy</h2>
-        <p class="summary">Marketing site and student platform for an IGCSE and A Level tuition academy in Colombo 07. Parents compare subjects and prices, book a free demo class on WhatsApp, and browse exam results; students sign in with Google to a dashboard, and staff manage content from an admin panel.</p>
-        <a class="live" href="https://aspireacademy.com.lk/" target="_blank" rel="noopener"><span class="dot"></span>aspireacademy.com.lk
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    <article class="case" id="academy">
+      <div class="case-head">
+        <div><p class="name">Aspire Academy</p><h3>From a parent's first question to a free demo class</h3></div>
+        <p class="sum">The website and student platform for an IGCSE and A Level academy in Colombo 07, and the business I direct. Parents compare subjects and prices, check exam results and book a demo class on WhatsApp.</p>
       </div>
-      <dl class="meta">
-        <div><dt>Role</dt><dd>Design, front end, data model and deployment</dd></div>
-        <div><dt>Audience</dt><dd>Students aged 14–19 and their parents, in Sri Lanka and abroad</dd></div>
-        <div><dt>Stack</dt><dd><div class="chips"><span class="chip">React 19</span><span class="chip">Tailwind CSS</span><span class="chip">Radix / shadcn</span><span class="chip">Supabase</span><span class="chip">Vercel Functions</span><span class="chip">React Router 7</span></div></dd></div>
-        <div><dt>Growth</dt><dd>Schema.org structured data, per-page SEO, WhatsApp and lead-capture popup</dd></div>
-      </dl>
-    </div>
-    <div class="lead-shot browser zoom" data-full="img/academy-home.webp" data-cap="Aspire Academy home">
-      <div class="bar"><i></i><i></i><i></i><div class="url">aspireacademy.com.lk</div></div>
-      <img src="img/academy-home.webp" alt="Aspire Academy home page hero" loading="lazy" width="1600" height="1000">
-    </div>
-    <ul class="feat">
-      <li><h3>Location-aware pricing</h3><p>An IP lookup shows Sri Lankan visitors local rates and overseas visitors international rates for group and individual classes.</p></li>
-      <li><h3>Results gallery</h3><p>Exam results filter by level, subject, year and board, with live totals for A*, A and B grades.</p></li>
-      <li><h3>Portals on Supabase</h3><p>Email or Google sign-in, enrolments and a student dashboard, plus an admin dashboard for the academy team.</p></li>
-    </ul>
-    <div class="gallery">
-      <figure class="w3"><div class="browser zoom" data-full="img/academy-programmes.webp" data-cap="Programmes and stats"><div class="bar"><i></i><i></i><i></i><div class="url">aspireacademy.com.lk</div></div><img src="img/academy-programmes.webp" alt="IGCSE and A Level programme cards" loading="lazy" width="1440" height="900"></div><figcaption>Programme cards for IGCSE and A Levels.</figcaption></figure>
-      <figure class="w3"><div class="browser zoom" data-full="img/academy-results-top.webp" data-cap="Results page"><div class="bar"><i></i><i></i><i></i><div class="url">aspireacademy.com.lk/results</div></div><img src="img/academy-results-top.webp" alt="Results page with grade totals and filters" loading="lazy" width="1600" height="844"></div><figcaption>Results with grade totals and filters.</figcaption></figure>
-      <figure class="w2"><div class="browser zoom" data-full="img/academy-alevels.webp" data-cap="A Level programmes"><div class="bar"><i></i><i></i><i></i><div class="url">aspireacademy.com.lk/a-levels</div></div><img src="img/academy-alevels.webp" alt="A Level programmes with AS and A2 toggle" loading="lazy" width="1600" height="1000"></div><figcaption>AS / A2 toggle with session pricing.</figcaption></figure>
-      <figure class="w2"><div class="browser zoom" data-full="img/academy-about.webp" data-cap="About page"><div class="bar"><i></i><i></i><i></i><div class="url">aspireacademy.com.lk/about</div></div><img src="img/academy-about.webp" alt="About page" loading="lazy" width="1600" height="1000"></div><figcaption>About the academy.</figcaption></figure>
-      <figure class="w2"><div class="browser zoom" data-full="img/academy-login.webp" data-cap="Student sign-in"><div class="bar"><i></i><i></i><i></i><div class="url">aspireacademy.com.lk/login</div></div><img src="img/academy-login.webp" alt="Student sign-in with Google option" loading="lazy" width="1600" height="1000"></div><figcaption>Student portal sign-in.</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- CASE: CAMPUS -->
-<section class="case" id="campus">
-  <div class="wrap">
-    <div class="case-top">
-      <div>
-        <div class="eyebrow">Case study · International admissions</div>
-        <h2>Aspire Campus</h2>
-        <p class="summary">A Singapore-registered online campus selling two UK HNDs to students anywhere. The single-page site runs the whole funnel: enquiry, online application with ID and certificate uploads, a Stripe application fee, then a Student ID and portal access for accepted students. Staff work from a separate admin dashboard.</p>
-        <a class="live" href="https://aspirecollege.online/" target="_blank" rel="noopener"><span class="dot"></span>aspirecollege.online
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <div class="pair phone">
+        <figure><button type="button" class="shot" data-cap="Aspire Academy home page"><img src="img/academy-home.webp" alt="Aspire Academy home page" loading="lazy" width="1600" height="1000"></button></figure>
+        <figure><button type="button" class="shot tall" data-cap="Aspire Academy on a phone"><img src="img/academy-mobile.webp" alt="Aspire Academy home page on a phone" loading="lazy" width="780" height="1688"></button></figure>
       </div>
-      <dl class="meta">
-        <div><dt>Role</dt><dd>Full-stack build, payments integration and hosting setup</dd></div>
-        <div><dt>Market</dt><dd>Students anywhere in the world; intakes in January, June and September</dd></div>
-        <div><dt>Stack</dt><dd><div class="chips"><span class="chip">React</span><span class="chip">Tailwind</span><span class="chip">Node + Express</span><span class="chip">Prisma</span><span class="chip">PostgreSQL</span><span class="chip">Stripe</span><span class="chip">Nodemailer</span></div></dd></div>
-        <div><dt>Infra</dt><dd>Netlify front end proxying /api to Render; JWT cookie sessions, rate limits, honeypot spam trap</dd></div>
-      </dl>
-    </div>
-    <div class="lead-shot browser zoom" data-full="img/campus-home.webp" data-cap="Aspire Campus home">
-      <div class="bar"><i></i><i></i><i></i><div class="url">aspirecollege.online</div></div>
-      <img src="img/campus-home.webp" alt="Aspire Campus home page with a flight path animation" loading="lazy" width="1600" height="1000">
-    </div>
-    <ul class="feat">
-      <li><h3>Layered API</h3><p>Routes, controllers, services and repositories for enquiries, applications, blog and students, validated with Zod and hardened with Helmet and CORS.</p></li>
-      <li><h3>Payments and onboarding</h3><p>Application and course fees through Stripe with webhook confirmation; staff issue Student IDs and portal logins from the dashboard.</p></li>
-      <li><h3>Found by AI search</h3><p>JSON-LD for the organisation and both courses, plus an llms.txt file so assistants describe the programmes accurately.</p></li>
-    </ul>
-    <div class="gallery">
-      <figure class="w3"><div class="browser zoom" data-full="img/campus-admin-applications.webp" data-cap="Applications dashboard (demo records)"><div class="bar"><i></i><i></i><i></i><div class="url">aspirecollege.online/admin</div></div><img src="img/campus-admin-applications.webp" alt="Admin applications table with payments, documents and status" loading="lazy" width="1600" height="1000"></div><figcaption>Applications with payment state and documents (demo records).</figcaption></figure>
-      <figure class="w3"><div class="browser zoom" data-full="img/campus-admin-enquiries.webp" data-cap="Enquiries dashboard (demo records)"><div class="bar"><i></i><i></i><i></i><div class="url">aspirecollege.online/admin</div></div><img src="img/campus-admin-enquiries.webp" alt="Admin enquiries table with inline status editor" loading="lazy" width="1600" height="1000"></div><figcaption>Enquiries with inline status updates (demo records).</figcaption></figure>
-      <figure class="w2"><div class="browser zoom" data-full="img/campus-about.webp" data-cap="About section"><div class="bar"><i></i><i></i><i></i><div class="url">aspirecollege.online</div></div><img src="img/campus-about.webp" alt="About section" loading="lazy" width="1440" height="900"></div><figcaption>Online-first positioning.</figcaption></figure>
-      <figure class="w2"><div class="browser zoom" data-full="img/campus-credentials.webp" data-cap="Credentials section"><div class="bar"><i></i><i></i><i></i><div class="url">aspirecollege.online</div></div><img src="img/campus-credentials.webp" alt="Accreditation section" loading="lazy" width="1440" height="900"></div><figcaption>Accreditation up front.</figcaption></figure>
-      <figure class="ph"><div class="phone zoom" data-full="img/campus-mobile.webp" data-cap="Campus on mobile"><img src="img/campus-mobile.webp" alt="Campus home on a phone" loading="lazy" width="780" height="1688"></div><figcaption>Phone.</figcaption></figure>
-      <figure class="ph"><div class="phone zoom" data-full="img/academy-mobile.webp" data-cap="Academy on mobile"><img src="img/academy-mobile.webp" alt="Academy home on a phone" loading="lazy" width="780" height="1688"></div><figcaption>Academy, phone.</figcaption></figure>
-    </div>
+      <ul class="gains">
+        <li><b>The right price for each visitor</b>Families in Sri Lanka see local rates. Families overseas see international rates.</li>
+        <li><b>Results parents can check</b>Exam results filter by level, subject, year and board.</li>
+        <li><b>A home for students and staff</b>Students sign in to their own dashboard, and staff manage content themselves.</li>
+      </ul>
+      <div class="foot">
+        <a href="https://aspireacademy.com.lk/" target="_blank" rel="noopener">Visit aspireacademy.com.lk <svg class="ico"><use href="#out"/></svg></a>
+        <details><summary>For your technical team</summary><p>React 19, Tailwind CSS, Supabase for sign-in and data, Vercel Functions, structured data and per-page search optimisation.</p></details>
+      </div>
+    </article>
+
+    <article class="case" id="campus">
+      <div class="case-head">
+        <div><p class="name">Aspire Campus</p><h3>Open to students anywhere, from enquiry to enrolment</h3></div>
+        <p class="sum">A Singapore-registered online campus offering two UK HNDs. Students enquire, apply, upload their documents and pay the application fee by card. Once accepted, they receive a Student ID and portal access.</p>
+      </div>
+      <div class="pair even">
+        <figure><button type="button" class="shot" data-cap="Aspire Campus home page"><img src="img/campus-home.webp" alt="Aspire Campus home page" loading="lazy" width="1600" height="1000"></button><figcaption><b>What students see.</b> One page that carries them from interest to application.</figcaption></figure>
+        <figure><button type="button" class="shot" data-cap="Applications dashboard, demo records"><img src="img/campus-admin-applications.webp" alt="Applications dashboard with payments, documents and status" loading="lazy" width="1600" height="1000"></button><figcaption><b>What staff see.</b> Payments, documents and status side by side (demo records).</figcaption></figure>
+      </div>
+      <div class="foot">
+        <a href="https://aspirecollege.online/" target="_blank" rel="noopener">Visit aspirecollege.online <svg class="ico"><use href="#out"/></svg></a>
+        <details><summary>For your technical team</summary><p>React, Node and Express, Prisma, PostgreSQL, Stripe with webhook confirmation. Netlify front end with the API on Render, rate limits and spam protection.</p></details>
+      </div>
+    </article>
   </div>
 </section>
 
-<!-- STACK -->
-<section class="sec" id="stack" style="border-top:1px solid var(--line)">
+<section class="newer" id="newer">
   <div class="wrap">
-    <div class="sec-head">
-      <div><div class="eyebrow">Skills &amp; technologies</div><h2>What I reach for, and where it shipped.</h2></div>
-      <p>Tags show which of the four projects above uses each tool in production, so nothing here is a line I added to look complete.</p>
+    <h2>Newer work</h2>
+    <div class="pair side">
+      <video class="clip" src="img/aspire-crm.mp4" poster="img/aspire-crm.webp" width="1280" height="800" muted loop playsinline controls preload="none" aria-label="Screen recording of Aspire CRM: a counsellor opens the lead list, a student record and the WhatsApp inbox"></video>
+      <div><h3>Aspire CRM</h3><p>Helps college counsellors manage leads, calls and WhatsApp conversations, with lead assignment and reports. Every person in these three recordings is made up.</p></div>
     </div>
-    <div class="stack-grid" id="stackGrid"></div>
-    <div class="legend"><span><span class="tag">LMS</span> Aspire College LMS</span><span><span class="tag">COL</span> Aspire College website</span><span><span class="tag">ACA</span> Aspire Academy</span><span><span class="tag">CAM</span> Aspire Campus</span></div>
+    <div class="pair even">
+      <div><video class="clip" src="img/aspire-fees.mp4" poster="img/aspire-fees.webp" width="1280" height="800" muted loop playsinline controls preload="none" aria-label="Screen recording of Aspire Fees: the invoice list, one paid invoice and the student list"></video>
+        <h3>Aspire Fees</h3><p>Fee billing and finance for a tuition institute, with invoices students can open from a link.</p></div>
+      <div><video class="clip" src="img/aspire-team.mp4" poster="img/aspire-team.webp" width="1280" height="800" muted loop playsinline controls preload="none" aria-label="Screen recording of Aspire Team Management: the directors’ overview, the calendar and a task being completed"></video>
+        <h3>Aspire Team Management</h3><p>An internal staff app for Aspire College and Aspire Study Abroad.</p></div>
+    </div>
+    <div class="post">
+      <h3>Artavon</h3><p>My own product: an AI art director that turns a short brief into editable posters, social posts and ads. These are concept pieces for made-up brands, plus one of Artavon’s own. The first three are one carousel.</p>
+      <div class="slides">
+        <button type="button" class="shot" data-cap="RAWLINE sneaker drop, slide 1 of 3"><img src="img/artavon-rawline-1.webp" alt="RAWLINE sneaker drop carousel, slide 1 of 3" loading="lazy" width="1080" height="1350"></button>
+        <button type="button" class="shot" data-cap="RAWLINE sneaker drop, slide 2 of 3"><img src="img/artavon-rawline-2.webp" alt="RAWLINE sneaker drop carousel, slide 2 of 3" loading="lazy" width="1080" height="1350"></button>
+        <button type="button" class="shot" data-cap="RAWLINE sneaker drop, slide 3 of 3"><img src="img/artavon-rawline-3.webp" alt="RAWLINE sneaker drop carousel, slide 3 of 3" loading="lazy" width="1080" height="1350"></button>
+      </div>
+      <div class="slides">
+        <button type="button" class="shot" data-cap="SHINE perfume post"><img src="img/artavon-shine.webp" alt="Perfume post where a tilted amber bottle forms the letter I in the word SHINE" loading="lazy" width="1080" height="1350"></button>
+        <button type="button" class="shot" data-cap="Lavender matcha post"><img src="img/artavon-matcha.webp" alt="Matcha bar post with a tall layered drink in front of the word MATCHA" loading="lazy" width="1080" height="1350"></button>
+        <button type="button" class="shot" data-cap="Nuvo wallet post"><img src="img/artavon-nuvo.webp" alt="Fintech post for the Nuvo wallet app" loading="lazy" width="1080" height="1350"></button>
+      </div>
+      <div class="slides two">
+        <button type="button" class="shot" data-cap="Stride new arrival post"><img src="img/artavon-stride.webp" alt="Sneaker hovering over the words New Arrival painted on a concrete wall" loading="lazy" width="1080" height="1080"></button>
+        <button type="button" class="shot" data-cap="Form Follows Feeling, Artavon brand post"><img src="img/artavon-feeling.webp" alt="Thumbprint pressed into terracotta clay above the words Form Follows Feeling" loading="lazy" width="1080" height="1080"></button>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- ABOUT -->
-<section class="sec" id="about" style="border-top:1px solid var(--line)">
+<section id="about">
   <div class="wrap about">
     <div>
-      <figure class="portrait"><img src="img/varrshan.webp" alt="Varrshan Sureshkumar" width="800" height="1000" loading="lazy"><figcaption><span class="dot"></span>Director, Aspire Academy · Colombo</figcaption></figure>
-      <div class="eyebrow">About</div>
-      <p class="big" style="margin-top:14px">I work inside the business I build for, so the software starts from how the college actually runs.</p>
+      <h2>I sit on your side of the table</h2>
+      <div class="say">
+        <p>I'm Director of Aspire Academy and operations coordinator at Aspire College of Higher Education. Day to day I see where admissions leak, where staff lose time and where customers get stuck, and I turn that into software.</p>
+        <p>You deal with one person who understands both the business and the build. I work with Claude Code as a pair programmer, which lets me ship and maintain systems of this size.</p>
+        <p>I'm also studying a Bachelor of Information Technology (Data Science) at Macquarie University.</p>
+      </div>
     </div>
-    <div class="body">
-      <p>I'm <strong>Varrshan Sureshkumar</strong>, Director of Aspire Academy and operations coordinator at Aspire College of Higher Education in Colombo, and the developer behind their platforms. Day to day I see where admissions leak, where lecturers lose time and where students get stuck, and I turn that into features.</p>
-      <p>I'm also studying a <strong>Bachelor of Information Technology (Data Science)</strong> at Macquarie University, and I take on freelance web projects. I build with <strong>Claude Code</strong> as a pair programmer, which lets one person ship and maintain systems of this size.</p>
-      <ol class="steps" aria-label="How I work">
-        <li><span>01</span>Sit with the people who will use it and map the real process first.</li>
-        <li><span>02</span>Model the data, then design the screens around the decisions people make.</li>
-        <li><span>03</span>Ship early to one programme or one batch, then roll out.</li>
-        <li><span>04</span>Stay on support: fix, measure, and keep improving after launch.</li>
+    <div>
+      <h3>How a project runs</h3>
+      <ol>
+        <li><div><b>Understand</b><span>I sit with the people who will use it and map how things really work.</span></div></li>
+        <li><div><b>Design</b><span>We agree on the screens around the decisions your team makes.</span></div></li>
+        <li><div><b>Launch small</b><span>One team or one group uses it first, then everyone.</span></div></li>
+        <li><div><b>Stay on</b><span>I fix, measure and keep improving it after launch.</span></div></li>
       </ol>
     </div>
   </div>
 </section>
 
-<!-- CONTACT -->
-<section class="sec" id="contact" style="padding-top:0">
+<section class="contact" id="contact">
   <div class="wrap">
-    <div class="contact">
-      <div>
-        <div class="eyebrow" style="color:color-mix(in srgb,var(--paper) 70%,transparent)">Contact</div>
-        <h2 style="margin-top:14px">Need a platform, not just a page?</h2>
-        <p>I take on learning platforms, admissions sites, admin dashboards and internal tools. Tell me what the process looks like today and I'll tell you how I'd build it.</p>
-      </div>
-      <div class="mailbox">
-        <label for="mail">Email</label>
-        <div class="mailrow">
-          <input id="mail" value="varrshansuereshh7@gmail.com" readonly aria-label="Email address">
-          <button id="copyMail" type="button">Copy</button>
-        </div>
-        <a href="mailto:varrshansuereshh7@gmail.com">Open in your email app</a>
-        <a class="li-btn" id="linkedinBtn" href="https://www.linkedin.com/in/varrshan-sureshkumar-2b05b3184/" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-          Connect on LinkedIn</a>
-      </div>
+    <h2>Tell me how it works today.</h2>
+    <p>Describe the process that slows you down, in your own words. I'll reply with how I would build it.</p>
+    <div class="actions">
+      <a class="btn" href="mailto:varrshansuereshh7@gmail.com?subject=A%20project%20for%20you">Email me</a>
+      <button type="button" class="copy" id="copyMail" aria-live="polite">Copy varrshansuereshh7@gmail.com</button>
+      <a href="https://www.linkedin.com/in/varrshan-sureshkumar-2b05b3184/" target="_blank" rel="noopener">Connect on LinkedIn</a>
     </div>
   </div>
 </section>
 </main>
 
-<footer>
-  <div class="wrap"><span>© 2026 Varrshan Sureshkumar · Colombo, Sri Lanka · <a href="https://www.linkedin.com/in/varrshan-sureshkumar-2b05b3184/" target="_blank" rel="noopener">LinkedIn</a></span><span>Screenshots captured September 2026</span></div>
-</footer>
+<footer><div class="wrap"><span>© 2026 Varrshan Sureshkumar, Colombo, Sri Lanka. All rights reserved. The designs, text, images and recordings on this site may not be copied or reused without written permission.</span><span>Screenshots and recordings from September to December 2026</span></div></footer>
 
-<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Screenshot preview">
-  <button type="button" id="lbClose" aria-label="Close preview">×</button>
-  <figure style="margin:0;display:grid;justify-items:center;max-width:100%"><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
-</div>
+<dialog class="lb" id="lb" aria-label="Enlarged screenshot"><button type="button" class="btn small" id="lbClose">Close</button><img id="lbImg" alt=""><p id="lbCap"></p></dialog>
 
 <script>
 (function(){
-  // theme toggle
-  const root=document.documentElement, tbtn=document.getElementById('themeBtn');
-  try{const t=localStorage.getItem('vs-theme'); if(t) root.setAttribute('data-theme',t);}catch(e){}
-  const isDark=()=>root.getAttribute('data-theme')?root.getAttribute('data-theme')==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
-  tbtn.addEventListener('click',()=>{const n=isDark()?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('vs-theme',n)}catch(e){}});
+  const $=id=>document.getElementById(id);
 
-  // header border on scroll
-  const top=document.getElementById('top');
-  addEventListener('scroll',()=>top.classList.toggle('scrolled',scrollY>8),{passive:true});
-
-  // LMS explorer
+  // LMS walkthrough: [file, title, caption]
   const S={
     admin:[
-      ['lms-admin','Overview','Headcounts, pending approvals and enrolment by programme.','/admin',true],
-      ['lms-admin-approvals','Approvals','Nothing reaches lecturers or students without sign-off.','/admin/approvals'],
-      ['lms-admin-scheduling','Class allocation','Sessions per batch and semester; timetables generate from here.','/admin/scheduling',true],
-      ['lms-admin-workflow','Assignment workflow','Draft 1 → Draft 2 → Final pipeline for every student.','/admin/workflow'],
-      ['lms-admin-attendance','Attendance','Per-session registers and per-student attendance rates.','/admin/attendance'],
-      ['lms-admin-results','Results release','Approved grades wait here until released to a batch.','/admin/results-release'],
-      ['lms-admin-students','Student database','Search, filter and export every student record.','/admin/students'],
-      ['lms-admin-programme','Programme units','Units, credits and semesters for each programme.','/admin/programmes'],
-      ['lms-admin-feedback','Unit feedback','Ratings and comments collected when a unit completes.','/admin/feedback'],
-    ],
+      ['lms-admin','College overview','Headcounts, pending approvals and enrolment by programme.'],
+      ['lms-admin-approvals','Approvals','Nothing reaches lecturers or students without sign-off.'],
+      ['lms-admin-scheduling','Class allocation','Allocate once. Every timetable is generated from here.'],
+      ['lms-admin-workflow','Assignment progress','Where every student stands, from first draft to final.'],
+      ['lms-admin-attendance','Attendance','Registers for each session and rates for each student.'],
+      ['lms-admin-results','Results release','Approved grades wait here until released.'],
+      ['lms-admin-students','Student database','Search, filter and export student records.'],
+      ['lms-admin-feedback','Student feedback','Ratings and comments collected when a unit ends.']],
     lecturer:[
-      ['lms-lecturer','My teaching','Today’s classes, marking load and assigned units.','/lecturer'],
-      ['lms-lecturer-timetable','Timetable','Month, week and day views with print and export.','/lecturer/timetable',true],
-      ['lms-lecturer-attendance','Attendance console','Open a timed QR code and watch check-ins arrive.','/lecturer/attendance'],
-      ['lms-lecturer-grading','Grading queue','Drafts awaiting feedback and finals ready to mark.','/lecturer/grading'],
-    ],
+      ['lms-lecturer','My teaching','Today’s classes, marking load and assigned units.'],
+      ['lms-lecturer-timetable','Timetable','Month, week and day views, ready to print.'],
+      ['lms-lecturer-attendance','Take attendance','Open a timed code and watch check-ins arrive.'],
+      ['lms-lecturer-grading','Marking queue','Drafts awaiting feedback and finals ready to mark.']],
     student:[
-      ['lms-student','Dashboard','Next class, due work, announcements and Aspire Buddy.','/student',true],
-      ['lms-student-timetable','Timetable','Published schedule with next class and today’s sessions.','/student/timetable',true],
-      ['lms-student-assignment','Assignment','Staged uploads: Draft 1, Draft 2, then final submission.','/student/assignments'],
-      ['lms-student-progress','Unit progress','Attendance per unit, results and the feedback form.','/student/progress'],
-      ['lms-student-attendance','Scan attendance','Scan the lecturer’s QR or type the code.','/student/attendance'],
-    ]
+      ['lms-student','Dashboard','Next class, due work and announcements.'],
+      ['lms-student-timetable','Timetable','The published schedule, with today’s sessions.'],
+      ['lms-student-assignment','Assignments','Two drafts with feedback, then the final submission.'],
+      ['lms-student-progress','Progress','Attendance and results for each unit.'],
+      ['lms-student-attendance','Check in','Scan the lecturer’s code or type it in.']]
   };
-  let role='admin', idx=0, mode='light';
-  const list=document.getElementById('screens'), img=document.getElementById('exImg'), url=document.getElementById('exUrl'),
-        cap=document.getElementById('exCap'), cnt=document.getElementById('exCount'), themeSeg=document.getElementById('shotTheme'), frame=document.getElementById('exFrame');
-  // preload
-  Object.values(S).flat().forEach(s=>{const i=new Image();i.src='img/'+s[0]+'.webp'; if(s[4]){const d=new Image();d.src='img/'+s[0]+'-dark.webp';}});
-  function renderList(){
-    list.innerHTML='';
-    S[role].forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.id='scr-'+s[0];
-      b.innerHTML='<b></b><span></span>';b.querySelector('b').textContent=s[1];b.querySelector('span').textContent=s[2];
-      b.setAttribute('aria-current',i===idx?'true':'false');b.addEventListener('click',()=>{idx=i;show();});list.appendChild(b);});
+  const label={admin:'Management',lecturer:'Lecturer',student:'Student'};
+  let role='admin', want='';
+  function show(i){
+    const [file,title,cap]=S[role][i], src='img/'+file+'.webp', im=$('tourImg');
+    want=src; im.style.opacity=.35;
+    const n=new Image(); n.onload=n.onerror=()=>{if(want!==src)return;im.src=src;im.alt=label[role]+' view: '+title;im.style.opacity=1;}; n.src=src;
+    $('tourCap').textContent=cap; $('tourShot').dataset.cap=title;
+    [...$('screens').children].forEach((b,j)=>b.setAttribute('aria-current',j===i));
   }
-  function show(){
-    const s=S[role][idx]; const hasDark=!!s[4]; themeSeg.hidden=!hasDark;
-    const m=hasDark?mode:'light'; const file='img/'+s[0]+(m==='dark'?'-dark':'')+'.webp';
-    img.style.opacity=.35; const nx=new Image(); nx.onload=()=>{img.src=file;img.style.opacity=1;}; nx.src=file;
-    img.alt='Aspire LMS '+role+' portal: '+s[1]; url.textContent='lms.aspirecollege.lk'+s[3]; cap.textContent=s[2];
-    cnt.textContent=(idx+1)+' / '+S[role].length; frame.dataset.full=file; frame.dataset.cap='LMS · '+s[1];
-    [...list.children].forEach((b,i)=>b.setAttribute('aria-current',i===idx?'true':'false'));
+  function list(){
+    $('screens').replaceChildren(...S[role].map((s,i)=>{const b=document.createElement('button');b.type='button';b.textContent=s[1];b.onclick=()=>show(i);return b;}));
+    show(0);
   }
-  document.querySelectorAll('[data-role]').forEach(b=>b.addEventListener('click',()=>{role=b.dataset.role;idx=0;
-    document.querySelectorAll('[data-role]').forEach(x=>x.setAttribute('aria-selected',x===b?'true':'false'));renderList();show();}));
-  document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.mode;
-    document.querySelectorAll('[data-mode]').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));show();}));
-  renderList();show();
+  const roles=document.querySelectorAll('[data-role]');
+  roles.forEach(b=>b.onclick=()=>{role=b.dataset.role;roles.forEach(x=>x.setAttribute('aria-pressed',x===b));list();});
+  list();
 
-  // stack
-  const G=[
-    ['Front end','Interfaces people use every day, on phones first.',[
-      ['React 19 & Next.js 16 (App Router)',['LMS','COL','ACA','CAM']],['TypeScript',['LMS','COL']],['Tailwind CSS, shadcn/ui, Radix',['LMS','ACA','CAM']],
-      ['Design systems in plain CSS',['COL']],['Recharts dashboards',['LMS','ACA']],['Responsive, accessible layouts',['LMS','COL','ACA','CAM']]]],
-    ['Back end & data','Models that match how the organisation works.',[
-      ['PostgreSQL & Prisma ORM',['LMS','CAM']],['Server actions & REST APIs',['LMS','COL','CAM']],['Node.js & Express',['CAM']],
-      ['Supabase (auth + Postgres)',['ACA']],['Cloudflare D1 (SQLite)',['COL']],['Zod validation',['LMS','CAM']]]],
-    ['Platform & integrations','Hosting, storage and the services around the app.',[
-      ['Vercel, Cloudflare Pages, Netlify, Render',['LMS','COL','ACA','CAM']],['Object storage: R2, Vercel Blob',['LMS','COL']],
-      ['Microsoft Graph (Teams meetings & attendance)',['LMS']],['Stripe payments & webhooks',['CAM']],['Claude API assistant',['COL']],['Email: SMTP, scheduled reminders',['LMS','CAM']]]],
-    ['Security & quality','The parts nobody sees until they fail.',[
-      ['Auth.js, JWT sessions, role-based access',['LMS','CAM']],['2FA for staff sign-in',['COL']],['CSP nonces & security headers',['LMS','COL','CAM']],
-      ['Rate limits, lockout, honeypots',['LMS','CAM','COL']],['SEO: JSON-LD, sitemaps, llms.txt',['COL','ACA','CAM']],['Excel / CSV exports',['LMS','CAM']]]],
-  ];
-  const sg=document.getElementById('stackGrid');
-  G.forEach(g=>{const d=document.createElement('div');d.className='group';
-    d.innerHTML='<h3></h3><p class="g"></p><ul class="skills"></ul>';d.querySelector('h3').textContent=g[0];d.querySelector('.g').textContent=g[1];
-    const ul=d.querySelector('ul');g[2].forEach(k=>{const li=document.createElement('li');li.innerHTML='<b></b><span class="used"></span>';
-      li.querySelector('b').textContent=k[0];const u=li.querySelector('.used');
-      k[1].forEach(t=>{const s=document.createElement('span');s.className='tag';s.textContent={LMS:'LMS',COL:'COL',ACA:'ACA',CAM:'CAM'}[t];u.appendChild(s);});ul.appendChild(li);});
-    sg.appendChild(d);});
+  // enlarge screenshots (native dialog handles focus and Escape)
+  const lb=$('lb');
+  document.querySelectorAll('.shot').forEach(b=>b.addEventListener('click',()=>{const im=b.querySelector('img');$('lbImg').src=im.src;$('lbImg').alt=im.alt;$('lbCap').textContent=b.dataset.cap;lb.showModal();}));
+  lb.addEventListener('click',e=>{if(e.target===lb||e.target.id==='lbClose')lb.close();});
 
-  // lightbox
-  const lb=document.getElementById('lb'), lbImg=document.getElementById('lbImg'), lbCap=document.getElementById('lbCap');
-  let lastFocus=null;
-  function openLb(el){lastFocus=el;const src=el.dataset.full||el.querySelector('img').src;lbImg.src=src;lbImg.alt=el.dataset.cap||'';lbCap.textContent=el.dataset.cap||'';lb.hidden=false;document.getElementById('lbClose').focus();}
-  function closeLb(){lb.hidden=true;lbImg.removeAttribute('src');if(lastFocus)lastFocus.focus();}
-  document.querySelectorAll('.zoom').forEach(el=>{el.tabIndex=0;el.setAttribute('role','button');if(!el.getAttribute('aria-label'))el.setAttribute('aria-label','Enlarge screenshot'+(el.dataset.cap?': '+el.dataset.cap:''));
-    el.addEventListener('click',()=>openLb(el));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLb(el);}});});
-  lb.addEventListener('click',e=>{if(e.target===lb||e.target.id==='lbClose')closeLb();});
-  addEventListener('keydown',e=>{if(e.key==='Escape'&&!lb.hidden)closeLb();});
-
-  // copy email
-  const cb=document.getElementById('copyMail'), mi=document.getElementById('mail');
-  cb.addEventListener('click',()=>{const done=()=>{cb.textContent='Copied';setTimeout(()=>cb.textContent='Copy',1600);};
-    try{navigator.clipboard.writeText(mi.value).then(done,()=>{mi.select();cb.textContent='Press Ctrl+C';});}catch(e){mi.select();}});
-
-  // reveal: only elements that start below the fold get a pre state
-  if(!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window){
-    const els=document.querySelectorAll('.case-top,.lead-shot,.feat,.gallery figure,.explorer,.row,.group,.contact');
-    const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.remove('pre');io.unobserve(en.target);}}),{rootMargin:'0px 0px -8% 0px'});
-    els.forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('pre','rv');io.observe(el);}});
+  // recordings play only while on screen, and never by themselves for people who prefer less motion
+  if(matchMedia('(prefers-reduced-motion:no-preference)').matches){
+    const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()),{threshold:.5});
+    document.querySelectorAll('.clip').forEach(v=>io.observe(v));
   }
+
+  const cm=$('copyMail'), was=cm.textContent;
+  cm.onclick=()=>navigator.clipboard.writeText('varrshansuereshh7@gmail.com').then(()=>{cm.textContent='Email address copied';setTimeout(()=>cm.textContent=was,1800);},()=>{location.href='mailto:varrshansuereshh7@gmail.com';});
 })();
 </script>
-
 </body>
 </html>
